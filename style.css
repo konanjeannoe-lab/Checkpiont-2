@@ -1,0 +1,65 @@
+. {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    height: 100vh;
+    background-image: url('https://elements-resized.envatousercontent.com/envato-dam-assets-production/EVA/TRX/5d/64/8f/91/81/v1_E10/E1081S0A.jpg?w=1400&cf_fit=scale-down&mark-alpha=18&mark=https%3A%2F%2Felements-assets.envato.com%2Fstatic%2Fwatermark4.png&q=85&format=auto&s=7f74ce345864a369cbe2e138a1f7ed29b8c5636873bf92c3a5668a4f0a0c5cdb');
+    background-size: cover;
+    background-position: center;
+}
+
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 1.2rem;
+}
+
+a:hover {
+    color: #1f1212;
+}
+
+header {
+    position: relative;
+    padding: 1rem 2rem;
+    margin: auto;
+    background-color: rgba(235, 182, 112, 0.219);
+}
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    height: 60px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgba(250, 228, 215, 0.623);
+}
+.navbar .links {
+    display: flex;
+    gap: 2rem;
+}
+.navbar button {
+    color: rgba(218, 142, 30, 0.63);
+    background-color: transparent;
+    padding: 0.5rem 1rem;
+}
+.button:hover {
+    background-color: rgba(209, 145, 50, 0.397);
+    color: #362335a4;
+    border: #1f1212 solid 2px;
+    margin: 15px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+
+}   
+
